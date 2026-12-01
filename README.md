@@ -1,8 +1,8 @@
 # Selected website concepts
 
-Original fictional portfolio concepts by Durgesh Kumar: architecture, automotive, clinic and a four-chapter silk story. No real business affiliation, paid-client history or commercial results are implied.
+Original fictional portfolio concepts by Durgesh Kumar: architecture, automotive, clinic, a four-chapter silk story, a coffee roastery (Ember & Oak) and a bakery (Morrow). The portfolio page also shows a website chatbot demo and an Excel sales dashboard. No real business affiliation, paid-client history or commercial results are implied.
 
-Static HTML/CSS/JavaScript, including original procedural graphics. Inquiry forms validate and preview locally; no personal information is submitted or stored by those demo forms. No booking, payment, order or real WhatsApp backend is configured in the portfolio concepts.
+Static HTML/CSS/JavaScript, including original procedural graphics. Ember & Oak and Morrow are hosted separately on Vercel and linked from the portfolio; Morrow uses free CC0 3D scans from Poly Haven. Inquiry forms validate and preview locally; no personal information is submitted or stored by those demo forms. No booking, payment, order or real WhatsApp backend is configured in the portfolio concepts.
 
 ## Extra Work — for fixed-price freelance web designers
 
