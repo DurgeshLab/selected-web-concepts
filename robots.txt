@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://durgeshlab.github.io/selected-web-concepts/sitemap.xml
